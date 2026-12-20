@@ -1,0 +1,59 @@
+{
+ "n_clean": 100,
+ "roundtrip_ok": 100,
+ "clean_models_with_violations": 0,
+ "plantuml_ok": 100,
+ "mean_ms": 0.14847671000012497,
+ "p95_ms": 0.14463600000169663,
+ "mean_classes": 9.95,
+ "fault_injection": {
+  "S1": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "S2": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "S3": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "S4": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 98
+  },
+  "M1": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "M2": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "M3": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "M4": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  },
+  "M5": {
+   "n": 100,
+   "detected": 100,
+   "detected_only_expected": 100
+  }
+ },
+ "overall_detection": 1.0,
+ "syntax_errors_rejected": 4,
+ "syntax_errors_total": 4
+}

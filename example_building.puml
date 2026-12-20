@@ -1,0 +1,72 @@
+@startuml
+class OccupancySensor <<Sensor>> {
+  +occupancySensorId: String
+  +value: Float
+  +unit: String
+  +measureOccupancy(): Float
+}
+class TemperatureSensor <<Sensor>> {
+  +temperatureSensorId: String
+  +value: Float
+  +unit: String
+  +measureTemperature(): Float
+}
+class CO2Sensor <<Sensor>> {
+  +cO2SensorId: String
+  +value: Float
+  +unit: String
+  +measureCO2(): Float
+}
+class BlindActuator <<Actuator>> {
+  +blindActuatorId: String
+  +state: Boolean
+  +activate(): void
+  +deactivate(): void
+  +setLevel(): void
+}
+class AirQualityService <<IoTService>> {
+  +serviceId: String
+  +threshold: Float
+  +evaluateRule(): Boolean
+  +notify(): void
+}
+class AccessService <<IoTService>> {
+  +serviceId: String
+  +threshold: Float
+  +evaluateRule(): Boolean
+  +notify(): void
+}
+class BuildingGateway <<IoTGateway>> {
+  +gatewayId: String
+  +receiveData(): void
+  +forwardData(): void
+}
+class BuildingCloud <<CloudPlatform>> {
+  +endpoint: String
+  +storeData(): void
+  +analyzeData(): void
+}
+class BLE <<CommunicationInterface>> {
+  +bitrate: Integer
+  +secure: Boolean
+  +send(): void
+  +receive(): void
+}
+class MQTT <<CommunicationInterface>> {
+  +bitrate: Integer
+  +secure: Boolean
+  +send(): void
+  +receive(): void
+}
+OccupancySensor -- BuildingGateway
+TemperatureSensor -- BuildingGateway
+CO2Sensor -- BuildingGateway
+BlindActuator -- BuildingGateway
+BuildingGateway -- BuildingCloud
+BuildingGateway -- BLE
+BuildingCloud -- MQTT
+AirQualityService -- CO2Sensor
+AirQualityService -- BlindActuator
+AccessService -- OccupancySensor
+AccessService -- BlindActuator
+@enduml
