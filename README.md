@@ -105,13 +105,5 @@ Relation:
 - The fault-injection faults and the rules were designed together, so the study checks that the rules are implemented as specified and that valid models are not rejected; it is not a measure of performance on LLM output.
 - `results_data.json` holds the values plotted in Fig. 2 of the paper. To plot other results, edit this file and rerun `make_figures.py`.
 
-## Citation
 
-```bibtex
-@inproceedings{babaalla_iot_uml_llm,
-  title  = {LLM-Driven Extraction and Semantic Validation of UML Class Diagrams for IoT System Modeling},
-  author = {Babaalla, Zakaria and Oubaha, Issam and Jakimi, Abdeslam and others},
-  note   = {Update with venue and year}
-}
-```
 
