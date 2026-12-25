@@ -19,6 +19,3 @@ m = parse(open("example_building.dsl").read())
 print(validate(m))        # [] if the model satisfies all rules; else (rule, element, message) tuples
 print(to_plantuml(m))
 ```
-
-
-
